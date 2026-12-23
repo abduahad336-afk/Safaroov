@@ -9,6 +9,7 @@ body {
     background-color: #f5f4f4;
     color: #12100c;
 }
+
 .header {
     max-width: 1440px;
     margin: 0 auto;
@@ -49,7 +50,7 @@ body {
     margin-left: 2px;
 }
 
-.btn-login {
+.btn1 {
     background-color: #12100c;
     color: #ffffff;
     border: none;
@@ -60,9 +61,10 @@ body {
     cursor: pointer;
 }
 
-.btn-login:hover {
+.btn1:hover {
     background-color: #2b2722;
 }
+
 .box1 {
     max-width: 1320px;
     margin: 35px auto 0;
@@ -92,20 +94,20 @@ body {
     margin-bottom: 44px;
 }
 
-.action-box {
+.row1 {
     display: flex;
     align-items: flex-start;
     gap: 24px;
 }
 
-.btn-group {
+.col1 {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 16px;
 }
 
-.btn-try {
+.btn2 {
     background-color: #ffae33;
     color: #12100c;
     border: none;
@@ -117,7 +119,7 @@ body {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
 }
 
-.btn-try:hover {
+.btn2:hover {
     background-color: #ffbe5c;
 }
 
@@ -127,7 +129,7 @@ body {
     gap: 28px;
 }
 
-.icon {
+.icon1 {
     width: 28px;
     height: 28px;
     object-fit: contain;
@@ -152,6 +154,7 @@ body {
     height: auto;
     display: block;
 }
+
 .box2 {
     max-width: 1100px;
     margin: 150px auto 120px;
@@ -165,12 +168,13 @@ body {
     line-height: 1.18;
 }
 
-.text-line {
+.line {
     color: #999795;
     font-weight: 400;
     text-decoration: line-through;
     text-decoration-thickness: 2px;
 }
+
 .box3 {
     max-width: 1320px;
     margin: 180px auto;
@@ -181,7 +185,7 @@ body {
     gap: 60px;
 }
 
-.left3 {
+.left2 {
     max-width: 610px;
     display: flex;
     flex-direction: column;
@@ -202,13 +206,13 @@ body {
     line-height: 1.35;
 }
 
-.btn-box3 {
+.btns1 {
     display: flex;
     gap: 16px;
     margin-top: 80px;
 }
 
-.btn-orange {
+.btn3 {
     background-color: #ffae33;
     color: #12100c;
     border: none;
@@ -220,11 +224,11 @@ body {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
-.btn-orange:hover {
+.btn3:hover {
     background-color: #ffbe5c;
 }
 
-.btn-pink {
+.btn4 {
     background-color: #ffb0ae;
     color: #12100c;
     border: none;
@@ -236,11 +240,11 @@ body {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
-.btn-pink:hover {
+.btn4:hover {
     background-color: #ffc2c0;
 }
 
-.right3 {
+.right2 {
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -254,6 +258,7 @@ body {
     border-radius: 14px;
     display: block;
 }
+
 .box4 {
     max-width: 1320px;
     margin: 220px auto 80px;
@@ -277,6 +282,7 @@ body {
     margin: 0 auto;
     box-shadow: 0 0 40px 2px rgba(255, 174, 51, 0.35);
 }
+
 .text4 {
     max-width: 820px;
     margin: 48px auto 36px;
@@ -285,13 +291,13 @@ body {
     line-height: 1.4;
 }
 
-.ext-btns {
+.btns2 {
     display: flex;
     justify-content: center;
     gap: 16px;
 }
 
-.btn-ext {
+.btn5 {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -306,11 +312,11 @@ body {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
-.btn-ext:hover {
+.btn5:hover {
     background-color: #f9f9f9;
 }
 
-.ext-icon {
+.icon2 {
     width: 22px;
     height: 22px;
     object-fit: contain;
@@ -330,32 +336,33 @@ body {
     color: #12100c;
 }
 
-.reviews {
+.cards1 {
     display: flex;
+    justify-content: center;
     gap: 24px;
-    overflow-x: auto;
-    padding-bottom: 12px;
+    flex-wrap: wrap;
 }
 
-.review-card {
+.card1 {
     background-color: #ffffff;
     border-radius: 16px;
     padding: 24px;
-    min-width: 360px;
-    max-width: 360px;
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     gap: 14px;
 }
 
-.review-text {
+.text5 {
     font-size: 15px;
     line-height: 1.5;
     color: #12100c;
 }
 
-.author {
+.user {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -363,20 +370,20 @@ body {
     padding-top: 8px;
 }
 
-.avatar {
+.img4 {
     width: 48px;
     height: 48px;
     border-radius: 50%;
     object-fit: cover;
 }
 
-.author-info {
+.info2 {
     font-size: 14px;
     line-height: 1.35;
     color: #12100c;
 }
 
-.author-info p {
+.info2 p {
     color: #56524e;
     margin-top: 2px;
 }
@@ -389,7 +396,7 @@ body {
     gap: 44px;
 }
 
-.logo-row {
+.row2 {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -397,7 +404,7 @@ body {
     gap: 56px;
 }
 
-.company-logo {
+.img5 {
     max-height: 36px;
     width: auto;
     object-fit: contain;
@@ -417,13 +424,13 @@ body {
     color: #12100c;
 }
 
-.cards6 {
+.cards2 {
     display: flex;
     gap: 28px;
     align-items: stretch;
 }
 
-.card6 {
+.card2 {
     flex: 1;
     background-color: #ffffff;
     border-radius: 20px;
@@ -431,21 +438,21 @@ body {
     text-align: center;
 }
 
-.card-title {
+.title7 {
     font-size: 32px;
     font-weight: 700;
     margin-bottom: 10px;
     color: #12100c;
 }
 
-.card-text {
+.text6 {
     font-size: 20px;
     color: #56524e;
     line-height: 1.4;
     margin-bottom: 44px;
 }
 
-.git-btns {
+.btns3 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -453,7 +460,7 @@ body {
     margin-bottom: 52px;
 }
 
-.btn-provider {
+.btn6 {
     width: 262px;
     height: 46px;
     border: none;
@@ -468,25 +475,25 @@ body {
     cursor: pointer;
 }
 
-.btn-gitlab {
+.orange {
     background-color: #fc6d26;
 }
 
-.btn-github {
+.black {
     background-color: #000000;
 }
 
-.btn-bitbucket {
+.blue {
     background-color: #2684ff;
 }
 
-.btn-icon {
+.icon3 {
     width: 24px;
     height: 24px;
     object-fit: contain;
 }
 
-.prefix-text {
+.text7 {
     font-size: 20px;
     font-style: italic;
     color: #56524e;
@@ -494,7 +501,7 @@ body {
     margin-bottom: 10px;
 }
 
-.prefix-badge {
+.tag {
     display: inline-block;
     background-color: #ffe4bc;
     color: #56524e;
@@ -503,14 +510,14 @@ body {
     font-size: 20px;
 }
 
-.lang-list {
+.list {
     display: flex;
     flex-direction: column;
     gap: 12px;
     margin-top: 32px;
 }
 
-.lang-row {
+.item {
     background-color: #f9f9f9;
     border-radius: 12px;
     padding: 12px 16px;
@@ -519,7 +526,7 @@ body {
     align-items: center;
 }
 
-.lang-left {
+.left3 {
     display: flex;
     align-items: center;
     gap: 16px;
@@ -527,13 +534,13 @@ body {
     color: #56524e;
 }
 
-.lang-icon {
+.icon4 {
     width: 26px;
     height: 26px;
     object-fit: contain;
 }
 
-.btn-launch {
+.btn7 {
     background-color: #12100c;
     color: #ffffff;
     border: none;
@@ -544,7 +551,7 @@ body {
     cursor: pointer;
 }
 
-.btn-launch:hover {
+.btn7:hover {
     background-color: #2b2722;
 }
 
@@ -553,12 +560,12 @@ body {
     padding: 48px 32px 28px;
 }
 
-.footer-inner {
+.box7 {
     max-width: 850px;
     margin: 0 auto;
 }
 
-.footer-top {
+.top {
     display: flex;
     justify-content: space-between;
     gap: 32px;
@@ -566,38 +573,38 @@ body {
     border-bottom: 1px solid #ece7e5;
 }
 
-.footer-col {
+.col2 {
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
 
-.footer-col h4 {
+.col2 h4 {
     font-size: 13px;
     font-weight: 700;
     color: #12100c;
     margin-bottom: 4px;
 }
 
-.footer-col a {
+.col2 a {
     text-decoration: none;
     font-size: 13px;
     color: #56524e;
     line-height: 1.4;
 }
 
-.footer-col a:hover {
+.col2 a:hover {
     color: #12100c;
 }
 
-.footer-bottom {
+.bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding-top: 24px;
 }
 
-.footer-logo {
+.copy {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -605,25 +612,26 @@ body {
     color: #56524e;
 }
 
-.footer-logo-img {
+.img6 {
     width: 24px;
     height: 24px;
     object-fit: contain;
 }
 
-.footer-socials {
+.socials {
     display: flex;
     align-items: center;
     gap: 16px;
 }
 
-.social-icon {
+.icon5 {
     width: 24px;
     height: 24px;
     object-fit: contain;
     cursor: pointer;
 }
-.cookie-bar {
+
+.cookie {
     background-color: #ece7e5;
     padding: 10px 24px;
     display: flex;
@@ -633,11 +641,11 @@ body {
     color: #56524e;
 }
 
-.cookie-bar a {
+.cookie a {
     color: #56524e;
 }
 
-.btn-cookie {
+.btn8 {
     background-color: #f9f9f9;
     border: none;
     border-radius: 8px;
@@ -647,6 +655,6 @@ body {
     cursor: pointer;
 }
 
-.btn-cookie:hover {
+.btn8:hover {
     background-color: #ffffff;
 }
